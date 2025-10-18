@@ -1,0 +1,56 @@
+[
+    {
+        "Firstname": "Zhao",
+        "Lastneme": "dong",
+        "email": "@3413.com",
+        "dateOfBirth": "7.8",
+        "address": {
+            "street": "Maple Street 45",
+            "city": "Springfield",
+            "state": "Illinois",
+            "zipCode": "62704"
+        },
+        "perences": {
+            "theme": "pink",
+            "language": "ch",
+            "notifications": "open",
+            "subscription": true
+        }
+    },
+    {
+        "Firstname": "K",
+        "Lastneme": "d",
+        "email": "@965E.com",
+        "dateOfBirth": "12.1",
+        "address": {
+            "street": "Oak Avenue 123",
+            "city": "Rivertown",
+            "state": "Oregon",
+            "zipCode": "97203"
+        },
+        "perences": {
+            "theme": "black",
+            "language": "En",
+            "notifications": "close",
+            "subscription": false
+        }
+    },
+    {
+        "Firstname": "Hua",
+        "Lastneme": "hu",
+        "email": "@349PE.com",
+        "dateOfBirth": "9.3",
+        "address": {
+            "street": "Pine Road 78",
+            "city": "Lakeside",
+            "state": "Texas",
+            "zipCode": "78701"
+        },
+        "perences": {
+            "theme": "blue",
+            "language": "Ger",
+            "notifications": "open",
+            "subscription": true
+        }
+    }
+]

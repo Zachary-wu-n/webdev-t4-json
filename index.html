@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Profiles</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f5f7fa;
+            padding: 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        header {
+            text-align: center;
+            margin-bottom: 30px;
+            padding: 20px;
+        }
+        
+        h1 {
+            color: #4a6fa5;
+            margin-bottom: 10px;
+        }
+        
+        .user-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+            gap: 20px;
+        }
+        
+        .user-card {
+            background-color: white;
+            border-radius: 8px;
+            padding: 20px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            border: 1px solid #e1e4e8;
+        }
+        
+        .user-card h3 {
+            margin-top: 0;
+            color: #4a6fa5;
+            border-bottom: 1px solid #e1e4e8;
+            padding-bottom: 10px;
+            margin-bottom: 15px;
+        }
+        
+        .user-details p {
+            margin: 10px 0;
+        }
+        
+        .address, .preferences {
+            margin-top: 15px;
+            padding-left: 10px;
+            border-left: 2px solid #6b8cbc;
+        }
+        
+        .address h4, .preferences h4 {
+            margin-top: 0;
+            color: #6b8cbc;
+            font-size: 1rem;
+            margin-bottom: 8px;
+        }
+        
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            padding: 20px;
+            color: #777;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>User Profiles</h1>
+        <p>User Information Display</p>
+    </header>
+    
+    <div class="user-list">
+        <div class="user-card">
+            <h3>Zhao dong</h3>
+            <div class="user-details">
+                <p><strong>Email:</strong> zhao.dong@3413.com</p>
+                <p><strong>Date of Birth:</strong> July 8</p>
+                
+                <div class="address">
+                    <h4>Address Information</h4>
+                    <p><strong>Street:</strong> Maple Street 45</p>
+                    <p><strong>City:</strong> Springfield</p>
+                    <p><strong>State:</strong> Illinois</p>
+                    <p><strong>ZIP Code:</strong> 62704</p>
+                </div>
+                
+                <div class="preferences">
+                    <h4>Preferences</h4>
+                    <p><strong>Theme:</strong> pink</p>
+                    <p><strong>Language:</strong> ch</p>
+                    <p><strong>Notifications:</strong> Enabled</p>
+                    <p><strong>Subscription:</strong> Yes</p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="user-card">
+            <h3>K d</h3>
+            <div class="user-details">
+                <p><strong>Email:</strong> k.d@965E.com</p>
+                <p><strong>Date of Birth:</strong> December 1</p>
+                
+                <div class="address">
+                    <h4>Address Information</h4>
+                    <p><strong>Street:</strong> Oak Avenue 123</p>
+                    <p><strong>City:</strong> Rivertown</p>
+                    <p><strong>State:</strong> Oregon</p>
+                    <p><strong>ZIP Code:</strong> 97203</p>
+                </div>
+                
+                <div class="preferences">
+                    <h4>Preferences</h4>
+                    <p><strong>Theme:</strong> black</p>
+                    <p><strong>Language:</strong> En</p>
+                    <p><strong>Notifications:</strong> Disabled</p>
+                    <p><strong>Subscription:</strong> No</p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="user-card">
+            <h3>Hua hu</h3>
+            <div class="user-details">
+                <p><strong>Email:</strong> hua.hu@349PE.com</p>
+                <p><strong>Date of Birth:</strong> September 3</p>
+                
+                <div class="address">
+                    <h4>Address Information</h4>
+                    <p><strong>Street:</strong> Pine Road 78</p>
+                    <p><strong>City:</strong> Lakeside</p>
+                    <p><strong>State:</strong> Texas</p>
+                    <p><strong>ZIP Code:</strong> 78701</p>
+                </div>
+                
+                <div class="preferences">
+                    <h4>Preferences</h4>
+                    <p><strong>Theme:</strong> blue</p>
+                    <p><strong>Language:</strong> Ger</p>
+                    <p><strong>Notifications:</strong> Enabled</p>
+                    <p><strong>Subscription:</strong> Yes</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <footer>
+        <p>User Profile System &copy; 2023</p>
+    </footer>
+</body>
+</html>
